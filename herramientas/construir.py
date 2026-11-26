@@ -16,7 +16,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 SITE = RAIZ / "site"
-BASE = "https://especialidades-formativas.github.io/ifcd093po/"
+BASE = "https://machinelearning-formacion.github.io/ifcd093po/"
 TIPOS = {"ejecuta": "Ejecuta", "explora": "Explora", "compruebalo": "Comprueba", "actualizado": "Actualizado"}
 
 
