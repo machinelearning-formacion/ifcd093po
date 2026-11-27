@@ -14,7 +14,7 @@ de Online Retail II.
 
 ## Ficheros de código
 
-Los ficheros `.py` de esta carpeta son los listados del libro que preparan un caso
+Los ficheros `.py` de esta carpeta son los listados de la Unidad 3 que preparan un caso
 (por ejemplo, `h_ventas.py` construye las variables de la serie de ventas). Los listados de
 ampliación del cuaderno los importan (`from h_ventas import X, y`) para no repetir la
 preparación. No hay que abrirlos ni modificarlos.
